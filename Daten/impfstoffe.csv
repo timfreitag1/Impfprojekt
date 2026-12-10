@@ -1,0 +1,9 @@
+impfstoff_id;bezeichnung;intervall_tage;bestand;mindestbestand
+IS01;Tetanus/Diphtherie;3650;40;20
+IS02;Influenza;365;12;30
+IS03;FSME;1095;25;15
+IS04;Hepatitis B;1825;8;10
+IS05;Pneumokokken;2190;18;10
+IS06;COVID-19;365;30;25
+IS07;Masern/Mumps/Röteln;;15;10
+IS08;Gürtelrose;1825;zwölf;10
